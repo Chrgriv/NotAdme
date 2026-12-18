@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NotAdMe — Privacy Policy</title>
+  <style>
+    :root {
+      --bg: #0F1413;
+      --surface: #171D1C;
+      --border: #3D4947;
+      --text: #DEE4E1;
+      --muted: #BCC9C6;
+      --primary: #6BD8CB;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      line-height: 1.65;
+      padding: 40px 20px;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 36px 32px;
+    }
+    h1 { font-size: 28px; margin-bottom: 6px; color: var(--primary); }
+    .updated { font-size: 13px; color: var(--muted); margin-bottom: 24px; }
+    h2 { font-size: 18px; margin-top: 24px; margin-bottom: 8px; color: var(--text); }
+    p, li { font-size: 15px; color: var(--muted); margin-bottom: 10px; }
+    ul { padding-left: 20px; }
+    strong { color: var(--text); }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>NotAdMe Privacy Policy</h1>
+    <p class="updated">Last updated: December 18, 2026</p>
+
+    <p><strong>NotAdMe</strong> is a minimalist, privacy-first browser extension designed to block ads, trackers, video ads, popups, and betting/gambling banners. Your privacy is fundamental to how NotAdMe works: <strong>we do not collect, store, transmit, or sell any personal data or browsing history.</strong></p>
+
+    <h2>1. Data Collection</h2>
+    <p>NotAdMe does <strong>not</strong> collect any personally identifiable information, browsing history, search queries, form inputs, IP addresses, or telemetry. The extension makes <strong>zero</strong> network requests to external servers.</p>
+
+    <h2>2. Local Storage Only</h2>
+    <p>All user preferences—including your protection on/off state, Custom Block Domains, Allowlist entries, and local blocked-request counters—are stored exclusively on your device using the browser's built-in <code>storage.local</code> API. This data never leaves your browser.</p>
+
+    <h2>3. Permissions Explained</h2>
+    <ul>
+      <li><strong>declarativeNetRequest &amp; host permissions (&lt;all_urls&gt;)</strong>: Used solely by the browser's built-in filtering engine to block third-party ad, tracker, video ad, and betting/gambling network requests locally.</li>
+      <li><strong>storage</strong>: Used to save your custom blocklist, allowlist, and on/off state locally on your device.</li>
+      <li><strong>tabs</strong>: Used only to identify the current tab's hostname when you click "Allow This Site" and to display the live blocked counter badge on the toolbar icon.</li>
+    </ul>
+
+    <h2>4. Third-Party Sharing &amp; Remote Code</h2>
+    <p>NotAdMe does not share data with any third parties, does not include analytics or advertising SDKs, and does not load or execute any remote code. All filtering rules and scripts are bundled locally inside the extension package.</p>
+
+    <h2>5. Contact</h2>
+    <p>If you have any questions regarding this Privacy Policy, please contact the publisher via the support link listed on the Chrome Web Store or Microsoft Edge Add-ons store page.</p>
+  </main>
+</body>
+</html>
